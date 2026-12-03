@@ -83,14 +83,12 @@ html {
     width: 80%;
     height: 75vh;
     justify-content: center;
-    /* align-items: center; */
     overflow: hidden;
     margin: 0 150px;
 }
 
 .img-hero {
-    /* margin-top: 20px; */
-    position: relative;
+    position: relative; /* atau sesuai lebar wadah yang kamu pakai */
     display: inline-block;
     width: 80%;
     height: 620px;
@@ -100,7 +98,7 @@ html {
 .btn-beli {
     position: absolute;
     left: 50%;
-    top: 93%;
+    top: 93%; /* atau atur bottom / top sesuai posisi yang kamu mau */
     width: 70px;
     height: 40px;
     border-radius: 20px;
@@ -111,4 +109,9 @@ html {
     cursor: pointer;
     background-color: #0071e3;
     transform: translate(-50%, -50%);
+}
+
+.box-infor-new-brand {
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 1)50%, 
+    rgba(194, 193, 193, 0.5) 100%);
 }
