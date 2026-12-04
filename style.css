@@ -112,10 +112,6 @@ html {
     transform: translate(-50%, -50%);
 }
 
-.box-infor-new-brand {
-    background: linear-gradient(to bottom, rgba(255, 255, 255, 1)50%, 
-    rgba(194, 193, 193, 0.5) 100%);
-}
 
 .keunggulan-box {
     display: flex;
@@ -225,4 +221,63 @@ html {
     font-size: 30px;
     height: 30px;
     min-width: 10px;
+}
+
+.box-infor-new-brand {
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 1)50%, 
+    rgb(217, 221, 225) 100%);
+    padding-bottom: 50px;
+}
+
+
+.info-iphone-text {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+}
+
+.info-iphone-text h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 130px;
+}
+
+.info-iphone-text h1 {
+    font-size: 70px;
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.info-iphone-text p {
+    color: #515050;
+    font-size: 20px;
+    font-weight: 300;
+    max-width: 860px;
+    margin: 0 auto;
+}
+
+.img-box-bren-new {
+    display: flex;
+    background-color: transparent;
+    border: none;
+    min-width: 100%;
+    height: 90vh;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+}
+
+.img-iphone-duo {
+    object-fit: cover;
+    width: 85%;
+    /* box-shadow: 0 0 10px black; */
+}
+
+.text-se{
+    margin-top: 150px;
+    font-size: 40px;
+    font-weight: 500;
+    padding: 0 100px;
 }
