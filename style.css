@@ -362,7 +362,7 @@ html {
 
 .info-container-box h1 {
     font-size: 70px;
-    font-weight: 595;
+    font-weight: 600;
     letter-spacing: -2px;
 }
 
@@ -379,57 +379,58 @@ html {
 
 .img-info-hero {
     object-fit: cover;
-    width: 80%;
+    width: 100%;
     margin: 0 auto;
 }
 
 .info-layar-container {
-    background-color: transparent;
+    background-color:transparent;
     display: flex;
-    gap: 20px;
-    padding: 0 250px;
+    gap: 10px;
+    padding: 50px 50px;
     justify-content: center;
-    margin-top: 40px;
     padding-bottom: 60px;
 }
 
 .info-text {
     background-color: transparent;
-    width: 50%;
+    width: 70%;
+    height: 50vh;
+    
 }
 
 .info-text p {
-    max-width: 1500px;
-    margin-left: 150px;
+    font-size: 20px;
     color: #515050;
+    margin-left: 270px;
 }
 
 .highlight-info-text {
     background-color: transparent;
     display: flex;
     flex-direction: column;
-    width: 50%;
+    width: 70%;
     gap: 30px;
 }
 
 .info-permukaan {
-    margin-left: 90px;
+    margin: 0 100px;
 }
 
 .info-permukaan h2{
-    font-size: 30px;
+    font-size: 40px;
     font-weight: 500;
 }
 
 .info-permukaan p{
-    font-size: 10px;
+    font-size: 13px;
     font-weight: 300;
 }
 
 .info-perbadingan-container {
     background-color: #f5f5f5;
-    width: 55%;
-    height: 35vh;
+    width: 70%;
+    height: 45vh;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -445,25 +446,25 @@ html {
 }
 
 .perbadingan-box h2{
-    font-size: 18px;
+    font-size: 25px;
     font-weight: 500;
-    max-width: 190px;
+    max-width: 290px;
     letter-spacing: 0px;
     padding-bottom: 25px;
 }
 
 .perbadingan-box h1{
-    font-size: 30px;
+    font-size: 40px;
     font-weight: 500;
 }
 
 .perbadingan-box p{
-    font-size: 10px;
+    font-size: 13px;
     font-weight: 300;
 }
 
 .img-perbandingan {
-    width: 260px;
-    margin-right: 80px;
-    margin-left: 50px;
+    width: 300px;
+    margin-right: 130px;
+    margin-left: 70px;
 }
