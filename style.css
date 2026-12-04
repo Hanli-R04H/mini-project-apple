@@ -225,7 +225,7 @@ html {
 
 .box-infor-new-brand {
     background: linear-gradient(to bottom, rgba(255, 255, 255, 1)50%, 
-    rgb(217, 221, 225) 100%);
+    rgba(217, 221, 225) 100%);
     padding-bottom: 50px;
 }
 
@@ -280,4 +280,56 @@ html {
     font-size: 40px;
     font-weight: 500;
     padding: 0 100px;
+}
+
+.box-info-produk {
+    background-color: transparent;
+    padding: 10px 70px;
+    display: flex;
+    gap: 10px;
+    min-height: 90vh;
+}
+
+.menu-container {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    width: 40%;
+    justify-content: center;
+}
+
+.box-continer-img {
+    background-color: transparent;
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    flex: 1;
+}
+
+.img-info-prodak {
+    width: 600px;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-bren-container {
+    background-color: #ffffff;
+}
+
+.menu-info-produk-btn {
+    font-weight: 500;
+    color: #0f0f0f;
+    display: inline-block; /* cara buat box agar panjang sesuai textnya*/
+    width: fit-content; /* cara buat box agar panjang sesuai textnya*/
+    background-color: #d9dde1;
+    padding: 20px 30px;
+    margin: 0 30px 10px;
+    border-radius: 30px;
+    text-decoration: none;
+}
+
+
+.icon-plus-produk-info {
+    margin-right: 10px;
+    font-weight: 500;
 }
