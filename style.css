@@ -343,6 +343,7 @@ html {
 
 .all-informasi-box {
     display: flex;
+    flex-direction: column;
     margin-top: 130px;
     background-color: #ffffff;
     min-height: 100vh;
@@ -467,4 +468,111 @@ html {
     width: 300px;
     margin-right: 130px;
     margin-left: 70px;
+}
+
+.info-ios-container {
+    display: flex;
+    flex-direction: column;
+    margin-top: 230px;
+    align-items: center;
+    gap: 10px;
+}
+
+.info-ios-container h2{
+    font-size: 20px;
+    font-weight: 500;
+    letter-spacing: 0px;
+}
+
+.info-ios-container h1{
+    max-width: 800px;
+    text-align: center;
+}
+
+.img-ios-contianer {
+    background-color: transparent;
+    width: 990px;
+    height: 80vh;
+}
+
+.img-ios {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-ios-container p {
+    font-size: 20px;
+    color: #515050;
+    text-align: center;
+    max-width: 800px;
+}
+
+.box-info-multitasking-box {
+    display: flex;
+    flex-direction: column;
+    margin-top: 150px;
+}
+
+.box-info-multitasking-box h1 {
+    font-size: 45px;
+    font-weight: 500;
+    max-width: 800px;
+    padding: 0 100px;
+}
+
+.box-card-container-multitasking {
+    background-color: transparent;
+    display: flex;
+    gap: 20px;
+    padding: 15px 100px;
+    margin-top: 20px;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+}
+
+.box-card-multitasking {
+    flex-shrink: 0;
+    background-color: transparent;
+    width: 800px;
+    height: 82vh;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.box-card-multitasking p {
+    color: #515050;
+    margin: 20px;
+    max-width: 600px;
+}
+
+.img-multitasking {
+    object-fit: cover;
+    width: 100%;
+    height: 70vh;
+    border-radius: 25px;
+}
+
+.scroll-box {
+    display: flex;
+    justify-content: end;
+    margin-right: 100px;
+    gap: 15px;
+}
+
+.btn-scroll {
+    background-color: #e2e1e1;
+    width: 35px;
+    height: 35px;
+    font-size: 20px;
+    text-align: center;
+    border-radius: 30px;
+    line-height: 35px;
+    cursor: pointer;
+    transition: background-color 0.50s ease;
+}
+
+.btn-scroll:hover {
+    background-color: #c3c2c2;
 }
