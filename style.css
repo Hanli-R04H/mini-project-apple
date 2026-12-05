@@ -512,6 +512,7 @@ html {
     display: flex;
     flex-direction: column;
     margin-top: 150px;
+    padding-bottom: 150px;
 }
 
 .box-info-multitasking-box h1 {
@@ -554,7 +555,7 @@ html {
     border-radius: 25px;
 }
 
-.scroll-box {
+.scroll-box-multitasking {
     display: flex;
     justify-content: end;
     margin-right: 100px;
@@ -575,4 +576,31 @@ html {
 
 .btn-scroll:hover {
     background-color: #c3c2c2;
+}
+
+.text-fitur-camera {
+    display: flex;
+    flex-direction: column;
+    padding: 0 170px;
+    gap: 20px;
+}
+
+.text-fitur-camera h1 {
+    font-size: 75px;
+    font-weight: 600;
+}
+
+.text-fitur-camera p {
+    font-size: 20px;
+    color: #515050;
+    max-width: 900px;
+}
+
+.info-fitur-camera-box {
+    margin: 0;
+    padding: 15px 170px;
+}
+
+.box-info-camera {
+    background-color: blue;
 }
