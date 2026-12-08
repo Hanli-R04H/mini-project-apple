@@ -654,3 +654,127 @@ html {
     font-size: 50px;
     font-weight: 100;
 }
+
+.new-fitur-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    margin-top: 10px;
+    padding: 15px 85px;
+}
+
+.new-fitur-container h1 {
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.new-fitur-container p {
+    color: #515050;
+    font-size: 16px;
+    font-weight: 300;
+    max-width: 850px;
+    margin: 35px auto;
+    text-align: center;
+}
+
+.box-img-new-fitur {
+    background-color: red;
+    margin-top: 45px;
+    height: 85vh;
+    border-radius: 25px;
+    overflow: hidden;
+}
+
+.img-new-fitur {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.menu-new-fitur-button-container {
+    display: flex;
+    background-color: #eceff1;
+    padding: 3px;
+    border-radius: 30px;
+    margin: 0 auto;
+    margin-top: 40px;
+    justify-content: center;
+    text-align: center;
+    gap: 1px;
+}
+
+.menu-new-fitur-btn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #0f0f0f;
+    color: #ffffff;
+    max-width: 120px;
+    height: 40px;
+    line-height: 40px;
+    width: fit-content;
+    border-radius: 50px;
+    padding: 0 16px;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.menu-new-fitur-btnn {
+    display: inline-block;
+    text-decoration: none;
+    background-color: transparent;
+    color: #0f0f0f;
+    max-width: 120px;
+    height: 40px;
+    line-height: 40px;
+    width: fit-content;
+    border-radius: 50px;
+    padding: 0 16px;
+    font-size: 13px;
+    font-weight: 300;
+}
+
+.info-setting-camera-container {
+    margin-top: 80px;
+}
+
+.info-setting-camera-container h1 {
+    padding: 0 85px;
+    font-size: 45px;
+    font-weight: 600;
+}
+
+.container-card-info-setting-camera {
+    background-color: transparent;
+    display: flex;
+    margin-top: 30px;
+    
+    gap: 20px;
+    overflow-x: auto;
+    scrollbar-width: auto;
+    scroll-behavior: smooth;
+    padding: 20px 85px;
+}
+
+.box-card-info-setting-container {
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    width: 750px;
+    height: 75vh;
+    overflow: hidden;
+    border-radius: 30px;
+}
+
+.img-setting-camera-info {
+    object-fit: cover;
+    width: 100%;
+    height: 80%;
+    border-radius: 30px;
+}
+
+.box-card-info-setting-container p{
+    padding: 15px 30px;
+    max-width: 550px;
+    color: #515050;
+}
