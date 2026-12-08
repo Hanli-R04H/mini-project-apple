@@ -594,13 +594,63 @@ html {
     font-size: 20px;
     color: #515050;
     max-width: 900px;
+    padding-bottom: 40px;
 }
 
 .info-fitur-camera-box {
-    margin: 0;
-    padding: 15px 170px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    max-width: 1140px;
+    padding: 15px 150px;
+    gap: 20px;
 }
 
 .box-info-camera {
-    background-color: blue;
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    width: 550px;
+    height: 30vh;
+    overflow: hidden;
+}
+
+.box-info-fitur-camera-img {
+    align-items: center;
+    grid-row: span 2;
+    min-height: 150vh;
+}
+
+.img-fitur-camera {
+    width: 500px;
+    height: 150vh;
+    object-fit: fill;
+}
+
+.text-info-camera {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    overflow: hidden;
+}
+
+.info-text-camera {
+    display: flex;
+    flex-direction: column;
+    background-color: transparent;
+    padding: 20px;
+}
+
+.info-text-camera p {
+    max-width: 150px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.info-text-camera h1 {
+    font-weight: 500;
+}
+
+.icon-video {
+    font-size: 50px;
+    font-weight: 100;
 }
